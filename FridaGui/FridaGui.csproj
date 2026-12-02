@@ -1,0 +1,66 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net10.0-windows</TargetFramework>
+		<LangVersion>14.0</LangVersion>
+		<Nullable>disable</Nullable>
+		<UseWindowsForms>true</UseWindowsForms>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<BaseOutputPath></BaseOutputPath>
+
+		<!-- Disable framework/runtime subfolders so output goes directly to bin\ -->
+		<AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+		<AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+
+		<!-- Set output folder to bin\ at project root -->
+		<OutputPath>bin\</OutputPath>
+
+		<!-- Optional: agar publish -o juga tidak tambahkan tfw -->
+		<AppendPublishTargetFrameworkToOutputPath>false</AppendPublishTargetFrameworkToOutputPath>
+		<ApplicationManifest>app.manifest</ApplicationManifest>
+		<ApplicationIcon>fa.ico</ApplicationIcon>
+		<PackageIcon>fa.ico</PackageIcon>
+		<AssemblyVersion>1.0.0</AssemblyVersion>
+		<FileVersion>1.0.0</FileVersion>
+	</PropertyGroup>
+
+	<ItemGroup>
+	  <Content Include="fa.ico" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <ProjectReference Include="..\FridaGui.Components\FridaGui.Components.csproj" />
+	  <ProjectReference Include="..\FridaGui.Extensions\FridaGui.Extensions.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <Compile Update="Properties\Resources.Designer.cs">
+	    <DesignTime>True</DesignTime>
+	    <AutoGen>True</AutoGen>
+	    <DependentUpon>Resources.resx</DependentUpon>
+	  </Compile>
+	</ItemGroup>
+
+	<ItemGroup>
+	  <EmbeddedResource Update="Properties\Resources.resx">
+	    <Generator>PublicResXFileCodeGenerator</Generator>
+	    <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+	  </EmbeddedResource>
+	</ItemGroup>
+
+	<ItemGroup>
+	  <None Update="fa.ico">
+	    <Pack>True</Pack>
+	    <PackagePath>\</PackagePath>
+	  </None>
+	</ItemGroup>
+
+	<!-- Jika ingin berbeda per konfigurasi: tetapkan juga di masing-masing PropertyGroup ber-Condition 
+	<PropertyGroup Condition="'$(Configuration)'=='Debug'">
+		<OutputPath>bin\</OutputPath>
+	</PropertyGroup>
+	<PropertyGroup Condition="'$(Configuration)'=='Release'">
+		<OutputPath>bin\</OutputPath>
+	</PropertyGroup>-->
+</Project>

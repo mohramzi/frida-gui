@@ -1,0 +1,54 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net10.0-windows</TargetFramework>
+		<LangVersion>14.0</LangVersion>
+		<Nullable>disable</Nullable>
+		<UseWindowsForms>true</UseWindowsForms>
+		<ImplicitUsings>enable</ImplicitUsings>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\FridaGui.Extensions\FridaGui.Extensions.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Compile Update="BorderedPanel.cs">
+			<SubType>Component</SubType>
+		</Compile>
+		<Compile Update="FastColoredTextBox\AutocompleteMenu.cs">
+			<SubType>Component</SubType>
+		</Compile>
+		<Compile Update="FastColoredTextBox\DocumentMap.cs">
+			<SubType>Component</SubType>
+		</Compile>
+		<Compile Update="FastColoredTextBox\FastColoredTextBox.cs">
+			<SubType>UserControl</SubType>
+		</Compile>
+		<Compile Update="FastColoredTextBox\FindForm.cs">
+			<SubType>Form</SubType>
+		</Compile>
+		<Compile Update="FastColoredTextBox\GoToForm.cs">
+			<SubType>Form</SubType>
+		</Compile>
+		<Compile Update="FastColoredTextBox\HotkeysEditorForm.cs">
+			<SubType>Form</SubType>
+		</Compile>
+		<Compile Update="FastColoredTextBox\ReplaceForm.cs">
+			<SubType>Form</SubType>
+		</Compile>
+		<Compile Update="FastColoredTextBox\Ruler.cs">
+			<SubType>UserControl</SubType>
+		</Compile>
+		<Compile Update="FastColoredTextBox\UnfocusablePanel.cs">
+			<SubType>UserControl</SubType>
+		</Compile>
+		<Compile Update="IconTextBox.cs">
+			<SubType>UserControl</SubType>
+		</Compile>
+		<Compile Update="RichTextBoxContextMenu.cs">
+			<SubType>Component</SubType>
+		</Compile>
+	</ItemGroup>
+
+</Project>
