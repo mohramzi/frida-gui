@@ -47,12 +47,14 @@
             mnuHelp = new ToolStripMenuItem();
             fmnuHelpInstallFrida = new ToolStripMenuItem();
             fmnuHelpSyncVersion = new ToolStripMenuItem();
+            toolStripMenuItem8 = new ToolStripSeparator();
+            fmnuHelpUpdatePIP = new ToolStripMenuItem();
             toolStripMenuItem7 = new ToolStripSeparator();
             fmnuHelpAbout = new ToolStripMenuItem();
             headerPanel = new Panel();
             lblHeaderSubtitle = new Label();
             lblHeaderTitle = new Label();
-            statusStrip1 = new StatusStrip();
+            statusStripMain = new StatusStrip();
             panelLeft = new Panel();
             tv = new TreeView();
             imageList1 = new ImageList(components);
@@ -224,7 +226,7 @@
             // 
             // mnuHelp
             // 
-            mnuHelp.DropDownItems.AddRange(new ToolStripItem[] { fmnuHelpInstallFrida, fmnuHelpSyncVersion, toolStripMenuItem7, fmnuHelpAbout });
+            mnuHelp.DropDownItems.AddRange(new ToolStripItem[] { fmnuHelpInstallFrida, fmnuHelpSyncVersion, toolStripMenuItem8, fmnuHelpUpdatePIP, toolStripMenuItem7, fmnuHelpAbout });
             mnuHelp.Name = "mnuHelp";
             mnuHelp.Size = new Size(44, 19);
             mnuHelp.Text = "Help";
@@ -244,6 +246,18 @@
             fmnuHelpSyncVersion.Size = new Size(194, 22);
             fmnuHelpSyncVersion.Text = "Sync Frida Version";
             fmnuHelpSyncVersion.Click += fmnuHelpSyncVersion_Click;
+            // 
+            // toolStripMenuItem8
+            // 
+            toolStripMenuItem8.Name = "toolStripMenuItem8";
+            toolStripMenuItem8.Size = new Size(191, 6);
+            // 
+            // fmnuHelpUpdatePIP
+            // 
+            fmnuHelpUpdatePIP.Name = "fmnuHelpUpdatePIP";
+            fmnuHelpUpdatePIP.Size = new Size(194, 22);
+            fmnuHelpUpdatePIP.Text = "Update PIP";
+            fmnuHelpUpdatePIP.Click += fmnuHelpUpdatePIP_Click;
             // 
             // toolStripMenuItem7
             // 
@@ -289,15 +303,15 @@
             lblHeaderTitle.TabIndex = 0;
             lblHeaderTitle.Text = "Frida Assistant";
             // 
-            // statusStrip1
+            // statusStripMain
             // 
-            statusStrip1.BackColor = Color.FromArgb(248, 250, 252);
-            statusStrip1.ForeColor = Color.FromArgb(100, 116, 139);
-            statusStrip1.Location = new Point(0, 633);
-            statusStrip1.Name = "statusStrip1";
-            statusStrip1.Size = new Size(1140, 22);
-            statusStrip1.TabIndex = 1;
-            statusStrip1.Text = "statusStrip1";
+            statusStripMain.BackColor = Color.FromArgb(248, 250, 252);
+            statusStripMain.ForeColor = Color.FromArgb(100, 116, 139);
+            statusStripMain.Location = new Point(0, 633);
+            statusStripMain.Name = "statusStripMain";
+            statusStripMain.Size = new Size(1140, 22);
+            statusStripMain.TabIndex = 1;
+            statusStripMain.Text = "statusStrip1";
             // 
             // panelLeft
             // 
@@ -460,13 +474,14 @@
             // 
             // txtLog
             // 
-            txtLog.BackColor = Color.FromArgb(15, 23, 42);
+            txtLog.BackColor = Color.FromArgb(64, 64, 64);
             txtLog.BorderStyle = BorderStyle.None;
             txtLog.Dock = DockStyle.Fill;
             txtLog.Font = new Font("Cascadia Mono", 10F, FontStyle.Regular, GraphicsUnit.Point, 0);
             txtLog.ForeColor = Color.FromArgb(226, 232, 240);
             txtLog.Location = new Point(8, 8);
             txtLog.Name = "txtLog";
+            txtLog.ReadOnly = true;
             txtLog.Size = new Size(814, 464);
             txtLog.TabIndex = 1;
             txtLog.Text = "";
@@ -758,7 +773,7 @@
             Controls.Add(splitter1);
             Controls.Add(panelLeft);
             Controls.Add(headerPanel);
-            Controls.Add(statusStrip1);
+            Controls.Add(statusStripMain);
             Controls.Add(menuStrip);
             Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             Icon = (Icon)resources.GetObject("$this.Icon");
@@ -794,7 +809,7 @@
         private Panel headerPanel;
         private Label lblHeaderTitle;
         private Label lblHeaderSubtitle;
-        private StatusStrip statusStrip1;
+        private StatusStrip statusStripMain;
         private ToolStripMenuItem mnuFile;
         private ToolStripMenuItem mnuView;
         private ToolStripMenuItem mnuTools;
@@ -858,5 +873,7 @@
         private ToolStripMenuItem mnuAppsPatch;
         private ToolStripMenuItem fmnuToolsDevices;
         private ToolStripMenuItem mnuDeviceFileExplorer;
+        private ToolStripSeparator toolStripMenuItem8;
+        private ToolStripMenuItem fmnuHelpUpdatePIP;
     }
 }

@@ -33,7 +33,7 @@ namespace FridaGui.Extensions.Commands
             {
                 if (line.StartsWith("List of devices", StringComparison.OrdinalIgnoreCase)) continue;
                 var parts = line.Split(new[] { '\t', ' ' }, StringSplitOptions.RemoveEmptyEntries);
-                if (parts.Length > 0 && parts[0] != "unauthorized" && parts[0] != "offline")
+                if (parts.Length > 1 && string.Equals(parts[1], "device", StringComparison.OrdinalIgnoreCase))
                 {
                     devices.Add(parts[0]);
                 }

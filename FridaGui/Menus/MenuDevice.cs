@@ -148,8 +148,6 @@
 
             try
             {
-                panelLeft.Enabled = false;
-
                 var version = await FridaService.GetFridaLocalVersion();
                 if (version == null)
                 {
@@ -203,10 +201,6 @@
             catch (Exception ex)
             {
                 WriteLog("Error: " + ex.GetAllMessages(), false);
-            }
-            finally
-            {
-                panelLeft.Enabled = true;
             }
         }
 

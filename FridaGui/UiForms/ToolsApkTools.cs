@@ -41,12 +41,10 @@ namespace FridaGui.UiForms
 
         protected override async void OnLoad(EventArgs e)
         {
-            base.OnLoad(e);
+            using var spinner = new LoadingSpinner(this, "Checking requirements...");
             try
             {
-                WriteLog("Checking requirements...");
-                panelTop.Enabled = false;
-
+                spinner.Show();
                 if (File.Exists(Constants.APKTOOL_SETTING_FILE))
                 {
                     var setting = SettingApkTool.Read();
@@ -83,8 +81,7 @@ namespace FridaGui.UiForms
             }
             finally
             {
-                panelTop.Enabled = true;
-                WriteLog("Checking requirement completed");
+                spinner.CloseLoading();
             }
         }
 

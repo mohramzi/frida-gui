@@ -138,13 +138,14 @@
             // 
             // txtLog
             // 
-            txtLog.BackColor = Color.FromArgb(15, 23, 42);
+            txtLog.BackColor = Color.FromArgb(64, 64, 64);
             txtLog.BorderStyle = BorderStyle.None;
             txtLog.Dock = DockStyle.Fill;
             txtLog.Font = new Font("Cascadia Mono", 9.5F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            txtLog.ForeColor = Color.FromArgb(226, 232, 240);
+            txtLog.ForeColor = Color.Yellow;
             txtLog.Location = new Point(1, 1);
             txtLog.Name = "txtLog";
+            txtLog.ReadOnly = true;
             txtLog.Size = new Size(618, 485);
             txtLog.TabIndex = 9;
             txtLog.Text = "";
