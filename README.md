@@ -6,7 +6,7 @@
 # How it works
 - Paste or write the script you want to use when spawning or attaching. The script in the Script tab is saved as `frida.js` in the app’s folder and used to run Frida. Frida logs and logcat output appear in the Logs tabs.
 - Install `7-Zip` to extract .xz files from Frida.
-- Download `Android SDK Platform Tools` and `Android Build Tools`, as well as `apktool` and `uber-apk-signer`. Place them under `platform-tools`, `build-tools`, and `apk-tools` (for apktool & uber-apk-signer).
+- Download `Android SDK Platform Tools` and `Android Build Tools`, as well as `apktool` and `uber-apk-signer`. Place them under `platform-tools`, `build-tools`, and `apk-tools` (for apktool & uber-apk-signer). This is now automated
 - If you plan to sign the APK, generate a `.keystore` first, then proceed with signing.
 
 Many APKs are now protected/obfuscated. If that’s the case, this tool may not be able to patch them with Frida Gadget.
@@ -49,7 +49,8 @@ Android Spawn is a Windows desktop GUI that wraps common **ADB** and **Frida** o
 
 ## Prerequisites
 - Windows 8 / 10 / 11
-- Required .NET9 Desktop Runtime
+- Required .NET10 Desktop Runtime
+- Python & PIP
 - ADB (Android Debug Bridge) available in PATH or configured in app settings
 - An unlocked Android device with:
   - Developer Options enabled
